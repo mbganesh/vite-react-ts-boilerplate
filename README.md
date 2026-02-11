@@ -62,8 +62,8 @@ To use this repository as a starting point for a new project, follow these steps
 1.  **Clone the repository:**
 
     ```bash
-    git clone https://github.com/mbganesh/vite-react-ts-boilerplate.git
-    cd vite-react-ts-boilerplate
+    git clone https://github.com/mbganesh/vite-react-ts-boilerplate.git frontend-app
+    cd frontend-app
     ```
 
 2.  **Install dependencies:**
